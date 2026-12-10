@@ -18,9 +18,9 @@
         "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
         "dev:init": "dotenv -e .env -- npm run db:init -w server && dotenv -e .env -- npm run dev:client",
         "start": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
-        "patch": "node scripts/release.js patch",
-        "minor": "node scripts/release.js minor",
-        "major": "node scripts/release.js major"
+        "patch": "node release/release.js patch",
+        "minor": "node release/release.js minor",
+        "major": "node release/release.js major"
     },
     "repository": {
         "type": "git",
