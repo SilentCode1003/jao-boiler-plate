@@ -4,7 +4,7 @@
         "client"
     ],
     "name": "jao-boiler-plate",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "scripts": {
         "dev:server": "dotenv -e .env -- npm run dev -w server",
         "dev:client": "dotenv -e .env -- npm run dev -w client",
