@@ -21,7 +21,7 @@ if (type === 'patch') { patch++; }
 const nextVersion = `${major}.${minor}.${patch}`;
 
 // Branch name based on version behavior (e.g., patch/v1.0.4, minor/v1.1.0, major/v2.0.0)
-const branchName = `${type}/v${nextVersion}`;
+const branchName = `${nextVersion}`;
 
 // 2. Create and switch to the new branch
 run(`git checkout -b ${branchName}`);

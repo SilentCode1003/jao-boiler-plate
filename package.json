@@ -1,10 +1,24 @@
 {
+    "name": "jao-boiler-plate",
+    "version": "1.0.1",
+    "description": "just for fun",
+    "keywords": [],
+    "homepage": "https://github.com/SilentCode1003/jao-boiler-plate#readme",
+    "bugs": {
+        "url": "https://github.com/SilentCode1003/jao-boiler-plate/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/SilentCode1003/jao-boiler-plate.git"
+    },
+    "license": "ISC",
+    "author": "Joseph Orencio",
+    "type": "commonjs",
+    "main": "index.js",
     "workspaces": [
         "server",
         "client"
     ],
-    "name": "jao-boiler-plate",
-    "version": "1.0.1",
     "scripts": {
         "dev:server": "dotenv -e .env -- npm run dev -w server",
         "dev:client": "dotenv -e .env -- npm run dev -w client",
@@ -22,18 +36,6 @@
         "minor": "node release/release.js minor",
         "major": "node release/release.js major"
     },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/SilentCode1003/jao-boiler-plate.git"
-    },
-    "keywords": [],
-    "author": "",
-    "license": "ISC",
-    "type": "commonjs",
-    "bugs": {
-        "url": "https://github.com/SilentCode1003/jao-boiler-plate/issues"
-    },
-    "homepage": "https://github.com/SilentCode1003/jao-boiler-plate#readme",
     "dependencies": {
         "crypto": "^1.0.1",
         "dotenv-cli": "^11.0.0",
