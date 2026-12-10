@@ -25,7 +25,11 @@
   },
   "files": [
     "index.js",
-    "template"
+    "client",
+    "server",
+    "release",
+    ".env.sample",
+    "readme.md"
   ],
   "workspaces": [
     "server",
